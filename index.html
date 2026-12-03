@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dra. Shayenne Frulani: dentista e harmonização facial em Resende</title>
+<meta name="description" content="Cirurgiã-dentista em Resende, RJ, com ortodontia, estética dental e harmonização facial. Atendimento somente particular, com avaliação individual.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dra. Shayenne Frulani: dentista e harmonização facial em Resende">
+<meta property="og:description" content="Ortodontia, facetas, lentes de contato dental, implantes e harmonização facial no mesmo plano de tratamento.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eeecea">
+<!-- <link rel="canonical" href="https://DOMINIO-DA-CLIENTE/"> (liberar quando o domínio existir) -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wdth,wght@75..100,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #eeecea; --p-surface: #e4e1dd; --p-ink: #333231; --p-muted: #625f5b;
+  --p-accent: #5c6b54; --p-accent-ink: #ffffff; --p-action: #5c6b54; --p-action-ink: #ffffff;
+  --p-inv-bg: #333231; --p-inv-surface: #3e3d3c; --p-inv-ink: #eeecea; --p-inv-muted: #adaba9;
+  --p-inv-accent: #eeecea; --p-inv-accent-ink: #333231; --p-inv-action: #eeecea; --p-inv-action-ink: #333231;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+  --display-tracking-xl: -0.016em;
+  --ly-scale: 1.12;
+}
+</style>
+<script>
+  /* Animações GSAP: só ligam se o visitante não pediu menos movimento. Se o GSAP não carregar em 4 s, tudo aparece normalmente. */
+  if (!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    document.documentElement.classList.add('js-anim');
+    window.__animT = setTimeout(function () { document.documentElement.classList.remove('js-anim'); }, 4000);
+  }
+</script>
+<style>
+  /* page CSS: only what sits inside a visual and the kit lacks */
+  .nav__logo { white-space: nowrap; }
+  .rows .rows__value { color: var(--muted); text-align: right; font-variant-numeric: normal; }
+  .rows--steps > li { grid-template-columns: minmax(0, 1fr); }
+  .rows--steps .rows__name { display: flex; align-items: center; gap: var(--s-3); }
+  .rows--steps p { margin: 0; max-width: 52ch; }
+  .side-text { font-size: var(--t-lead); line-height: 1.5; max-width: 46ch; }
+  .pic, .slot, .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(480px, var(--ly-fit)); }
+  .pic > img, .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 30%); }
+  .slot { display: grid; place-items: center; text-align: center; padding: var(--s-6); background: var(--surface); color: var(--muted); font-size: var(--t-small); }
+  .slot b { display: block; font: 500 var(--t-body)/1.4 var(--font-text); color: var(--ink); }
+  .about p { font-size: var(--t-lead); line-height: 1.5; max-width: 52ch; }
+  .about p + p { margin-top: var(--s-4); }
+  .about .rows { margin-top: var(--s-6); }
+  .visit-addr { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); letter-spacing: var(--display-tracking); font-style: normal; }
+  .group-label { margin: 0 0 var(--s-3); }
+  /* the tablet keeps the two columns (the page's split) so each section stays one screen */
+  /* buttons in pill: the primary filled, the secondary outlined */
+  html[data-buttons="pill"] .btn--secondary { background: transparent; border: 1px solid color-mix(in oklab, var(--ink) 38%, transparent); }
+  html[data-buttons="pill"] .btn--secondary:hover { background: color-mix(in oklab, var(--ink) 7%, transparent); border-color: var(--ink); }
+  .btn--xl { width: min(100%, 640px); }
+  .statement__text { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--t-h2); line-height: 1.16; letter-spacing: var(--display-tracking); max-width: 960px; text-wrap: pretty; }
+  .statement__text strong { font-weight: inherit; }
+  .rows--steps > li { border-bottom-color: var(--line); transition: border-color .5s; }
+  .rows--steps > li.is-on { border-bottom-color: color-mix(in oklab, var(--accent) 55%, var(--line)); }
+  .rows--steps > li :is(.rows__name, p) { transition: color .5s; }
+  html.js-anim .rows--steps > li:not(.is-on) :is(.rows__name, p) { color: var(--muted); }
+  .rows--steps .step-num { transition: background-color .5s, color .5s, border-color .5s; }
+  .rows--steps > li.is-on .step-num { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  /* GSAP: initial states, only when the animations are on (motion.js reveals them) */
+  .wm { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .14em; margin-bottom: -.14em; }
+  .wi { display: inline-block; will-change: transform; }
+  html.js-anim .hero h1 { visibility: hidden; }
+  html.js-anim .hero :is(.hero__kicker, .hero__lead, .btn-row .btn, .ly-float),
+  html.js-anim main section:not(.hero):not(.statement) .section-head > *,
+  html.js-anim main section:not(.hero) .rows:not(.rows--steps) > li,
+  html.js-anim #consulta .rows--steps > li,
+  html.js-anim main section:not(.hero) .faq__item,
+  html.js-anim main section:not(.hero) .about > p,
+  html.js-anim main section:not(.hero) .side-text,
+  html.js-anim main section:not(.hero) .stack-5 > *,
+  html.js-anim footer .closing__cta :is(.section-head > *, .btn),
+  html.js-anim footer .closing__links .grid > *,
+  html.js-anim footer .closing__links .footer__legal { opacity: 0; transform: translateY(26px); }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .wrap .grid.grid--top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.grid--top > * { grid-column: auto !important; }
+    .rows:not(.rows--steps) > li { grid-template-columns: minmax(0, 1fr); }
+    .rows:not(.rows--steps) .rows__value { grid-column: 1; grid-row: auto; max-width: none; text-align: left; }
+    #sorriso .rows__value, #face .rows__value { display: none; }
+    .about p, .side-text { font-size: var(--t-body); line-height: 1.6; }
+    .pic, .slot, .develop { height: min(560px, var(--ly-fit)); }
+    #faq .faq__item { padding-block: var(--s-6); }
+    .rows--steps > li { padding-block: var(--s-5); }
+  }
+  @media (max-width: 639px) {
+    .rows:not(.rows--steps) > li { grid-template-columns: minmax(0, 1fr); }
+    .rows:not(.rows--steps) .rows__value { grid-column: 1; grid-row: auto; max-width: none; white-space: normal; text-align: left; }
+    .pic, .slot, .develop { height: auto; aspect-ratio: 5 / 8; margin-top: var(--s-6); }
+    .map-slot { aspect-ratio: 1 / 2; }
+    #face .rows > li { padding-block: var(--s-6); }
+    #face .rows > li:first-child { padding-top: var(--s-6); }
+    #consulta .slot { aspect-ratio: 3 / 7; }
+    #sorriso, #face, #metodo, #sobre, #consulta, #faq, #visita { --h: 1; --hm: 2; }
+    .rows--steps > li { padding-block: var(--s-5); }
+    .faq > .faq__item { padding-block: var(--s-7); }
+    .faq > .faq__item:first-child { padding-top: var(--s-7); }
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Dra. Shayenne Frulani","description":"Cirurgiã-dentista com ortodontia, estética dental e harmonização facial.","medicalSpecialty":"Dentistry","address":{"@type":"PostalAddress","streetAddress":"Rua Sete de Setembro, 50, Liberdade","addressLocality":"Resende","addressRegion":"RJ","addressCountry":"BR"},"paymentAccepted":"Atendimento somente particular","identifier":"CRO RJ 41350"}
+</script>
+</head>
+<body>
+<!-- type: service
+     deal: hero split, nav nav-centre, close close-type (close-photo re-dealt: no photograph left for it), footer footer-dark, rhythm space, buttons pill (was block), mark ring, palette three-stones (first dealt, white-link-blue, clashed with the warm beige photographs), type instrument-serif / Instrument Sans (newsreader, dealt first, failed hero-lines at 45 characters)
+     motion: GSAP 3 + ScrollTrigger (motion.js) replaces assets/motion/motion.js and the dealt moments, by the client's request; buttons pill
+     config: config.js (WhatsApp, Instagram, consultorio name, hours) -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Ir para o conteúdo</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span><span data-clinic-name>Dra. Shayenne Frulani</span></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#sorriso">Sorriso</a></div>
+      <div class="nav__item"><a class="nav__link" href="#face">Face</a></div>
+      <div class="nav__item"><a class="nav__link" href="#metodo">Método</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" data-wa href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1%2C%20Dra.%20Shayenne%2C%20vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o">Agendar avaliação</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. HERO (split): a promessa e a avaliação -->
+  <section class="hero hero--split" aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Rua Sete de Setembro, 50, Liberdade, Resende</p>
+        <h1 id="hero-h">Dentista e harmonização facial em Resende</h1>
+        <p class="hero__lead">Ortodontia, facetas, lentes e implantes, com harmonização facial no mesmo plano. Atendimento somente particular.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" data-wa href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1%2C%20Dra.%20Shayenne%2C%20vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o">Agendar avaliação</a>
+          <a class="btn btn--secondary" href="#sorriso">Ver sorriso e face</a>
+        </div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="img/retrato-blazer-919.webp" srcset="img/retrato-blazer-560.webp 560w, img/retrato-blazer-919.webp 919w" sizes="(max-width: 1023px) 100vw, 628px" width="919" height="1152" alt="Dra. Shayenne Frulani sorrindo, de blazer vermelho, sentada com as mãos cruzadas em uma sala clara" style="--ly-pos: 50% 18%" fetchpriority="high" data-source="client" data-subject="retrato da Dra. Shayenne sorrindo, de blazer vermelho">
+        <div class="ly-float">
+          <div class="ly-float__row"><span>CRO RJ 41350</span><span>Resende, RJ</span></div>
+          <div class="ly-float__title">Dra. Shayenne Frulani, cirurgiã-dentista</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- 2. PILAR SORRISO -->
+  <section class="section" id="sorriso" aria-labelledby="sorriso-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sorriso-h">Ortodontia e estética do sorriso</h2>
+        <p>Do alinhamento dos dentes à reabilitação, cada etapa é planejada junto com o rosto.</p>
+      </div>
+      <div class="grid grid--top">
+        <ul class="rows span-6">
+          <li><span class="rows__name">Aparelho ortodôntico</span><span class="rows__value">Alinhamento dos dentes e da mordida</span></li>
+          <li><span class="rows__name">Alinhadores</span><span class="rows__value">Quando o caso permite</span></li>
+          <li><span class="rows__name">Facetas de porcelana</span><span class="rows__value">Forma e cor dos dentes da frente</span></li>
+          <li><span class="rows__name">Lentes de contato dental</span><span class="rows__value">Lâminas finas sobre o esmalte</span></li>
+          <li><span class="rows__name">Clareamento</span><span class="rows__value">Com avaliação prévia</span></li>
+          <li><span class="rows__name">Coroas</span><span class="rows__value">Dentes fragilizados</span></li>
+          <li><span class="rows__name">Implantes e próteses</span><span class="rows__value">Reposição de dentes ausentes</span></li>
+        </ul>
+        <figure class="pic span-6 start-7"><img src="img/sorriso-perfil-918.webp" srcset="img/sorriso-perfil-560.webp 560w, img/sorriso-perfil-918.webp 918w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 628px" width="918" height="1152" alt="Perfil de uma mulher sorrindo de olhos fechados, com a mão apoiada sob o queixo" style="--pos: 50% 30%" loading="lazy" data-source="client" data-subject="perfil sorrindo, mão no queixo"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. INTEGRAÇÃO: word-highlight (momento dealt, a frase da promessa central) -->
+  <section class="section statement" id="integracao" aria-label="Avaliação integrada">
+    <div class="wrap">
+      <p class="t-label">Avaliação integrada</p>
+      <p class="statement__text">O sorriso faz parte do rosto, e o rosto faz parte de quem você é. Por isso a avaliação olha <strong>os dois ao mesmo tempo</strong>, antes de qualquer decisão sobre tratamento.</p>
+    </div>
+  </section>
+
+  <!-- 4. PILAR FACE -->
+  <section class="section" id="face" aria-labelledby="face-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="face-h">Harmonização facial</h2>
+        <p>Toxina botulínica e preenchimento facial, com a indicação definida caso a caso.</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 stack-5">
+          <ul class="rows">
+            <li><span class="rows__name">Toxina botulínica</span><span class="rows__value">Linhas de expressão</span></li>
+            <li><span class="rows__name">Preenchimento facial</span><span class="rows__value">Volume e contorno</span></li>
+            <li><span class="rows__name">Consulta de avaliação</span><span class="rows__value">Primeiro passo de qualquer tratamento</span></li>
+          </ul>
+          <p class="side-text">A avaliação analisa o rosto em repouso e em movimento, junto com o sorriso, antes de qualquer indicação.</p>
+        </div>
+        <figure class="pic span-6 start-7"><img src="img/face-procedimento-944.webp" srcset="img/face-procedimento-944.webp 944w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 628px" width="944" height="1111" alt="A Dra. Shayenne de camisa branca aplicando um aparelho de cuidado facial sobre a bochecha" style="--pos: 50% 28%" loading="lazy" data-source="client" data-subject="procedimento facial com caneta aplicadora"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. MÉTODO -->
+  <section class="section" id="metodo" aria-labelledby="metodo-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="metodo-h">Método em 4 etapas</h2>
+      </div>
+      <div class="grid grid--top">
+        <ol class="rows rows--steps span-6">
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">1</span>Avaliação</span><p>Conversa, exame clínico e registro do sorriso e do rosto.</p></li>
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">2</span>Planejamento</span><p>Os achados viram um plano, com as opções e a ordem de cada etapa.</p></li>
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">3</span>Tratamento</span><p>A Dra. Shayenne conduz cada etapa e explica o que será feito antes de começar.</p></li>
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">4</span>Acompanhamento</span><p>Retornos para conferir o resultado e manter o que foi feito.</p></li>
+        </ol>
+        <figure class="pic span-6 start-7"><img data-parallax="off" src="img/detalhe-rosto-500.webp" width="500" height="625" alt="Detalhe do rosto da Dra. Shayenne, com olhar, nariz e lábios em primeiro plano" style="--pos: 50% 35%" loading="lazy" data-source="client" data-subject="detalhe do rosto, recorte"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SOBRE: picture-develops (momento dealt) -->
+  <section class="section" id="sobre" aria-labelledby="sobre-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sobre-h">Dra. Shayenne Frulani, cirurgiã-dentista</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 about">
+          <p>Atendo em Resende com ortodontia, estética do sorriso e harmonização facial. Trabalho com as duas frentes porque dente e rosto se influenciam, e um plano que olha só para um deles deixa metade do caso de fora.</p>
+          <p>O atendimento é somente particular. Cada plano parte do que a avaliação mostra, e só depois conversamos sobre tratamento.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Registro profissional</span><span class="rows__value">CRO RJ 41350</span></li>
+            <li><span class="rows__name">Atendimento</span><span class="rows__value">Somente particular</span></li>
+          </ul>
+        </div>
+        <figure class="develop span-6 start-7"><img src="img/retrato-sofa-928.webp" srcset="img/retrato-sofa-560.webp 560w, img/retrato-sofa-928.webp 928w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 628px" width="928" height="1152" alt="Dra. Shayenne sentada em um sofá claro, de blusa branca e calça azul-marinho, em uma sala de paredes bege" style="--pos: 50% 28%" loading="lazy" data-source="client" data-subject="retrato sentada no sofá"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ESTRUTURA E PRIMEIRA CONSULTA -->
+  <section class="section" id="consulta" aria-labelledby="consulta-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="consulta-h">Primeira consulta em 4 passos</h2>
+      </div>
+      <div class="grid grid--top">
+        <ol class="rows rows--steps span-6">
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">1</span>Conversa</span><p>O que incomoda, o que você espera e o que já foi feito antes.</p></li>
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">2</span>Exame</span><p>Dentes, gengiva, mordida e proporções do rosto.</p></li>
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">3</span>Registro</span><p>Fotos e, quando necessário, exames de imagem.</p></li>
+          <li><span class="rows__name"><span class="step-num" aria-hidden="true">4</span>Orientação</span><p>As opções indicadas para o seu caso, explicadas antes de você decidir.</p></li>
+        </ol>
+        <!-- PLACEHOLDER: trocar por foto real do consultório (recepção ou sala de atendimento), formato 4:3 ou maior -->
+        <div class="slot span-6 start-7" data-slot="foto" role="img" aria-label="Espaço reservado para a foto do consultório"><span><b>foto: consultório</b>recepção ou sala de atendimento</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. PERGUNTAS -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-h">7 perguntas frequentes</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="faq span-6">
+          <details class="faq__item" open><summary>Atende convênio?</summary><p>Não. O atendimento é somente particular.</p></details>
+          <details class="faq__item" open><summary>Como funciona a consulta de avaliação?</summary><p>Conversa, exame e orientação sobre as opções do seu caso. Você decide depois, no seu tempo.</p></details>
+          <details class="faq__item" open><summary>Posso tratar sorriso e face juntos?</summary><p>Sim. A avaliação olha os dois, e o plano indica o que fazer e em que ordem.</p></details>
+          <details class="faq__item" open><summary>Todo caso pode usar alinhadores?</summary><p>Depende. A indicação é feita na avaliação, e o aparelho ortodôntico segue como alternativa.</p></details>
+        </div>
+        <div class="faq span-6 start-7">
+          <details class="faq__item" open><summary>A harmonização muda a minha expressão?</summary><p>O plano respeita as suas proporções. O que é indicado, ou não, se define na avaliação.</p></details>
+          <details class="faq__item" open><summary>Quanto custa cada tratamento?</summary><p>O orçamento é feito depois da avaliação, porque cada caso é diferente.</p></details>
+          <details class="faq__item" open><summary>Como agendo a avaliação?</summary><p>Pelo botão de WhatsApp desta página. A conversa começa por ali.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. VISITA: endereço, horários e mapa -->
+  <section class="section" id="visita" aria-labelledby="visita-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="visita-h">Como chegar ao consultório</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 stack-5">
+          <address class="visit-addr">Rua Sete de Setembro, 50<br>Liberdade, Resende, RJ</address>
+          <p>Atendimento somente particular.</p>
+          <div>
+            <p class="t-label group-label">Horários</p>
+            <!-- horários editáveis em config.js (HORARIOS) -->
+            <dl class="hours" data-hours data-assumed>
+              <dt>Segunda a sexta</dt><dd>a preencher</dd>
+              <dt>Sábado</dt><dd>a preencher</dd>
+            </dl>
+          </div>
+          <p><a class="link" href="https://www.openstreetmap.org/search?query=Rua%20Sete%20de%20Setembro%2050%20Liberdade%20Resende%20RJ" target="_blank" rel="noopener">Ver o endereço no mapa</a></p>
+        </div>
+        <!-- PLACEHOLDER: bloco do mapa. Trocar por um mapa estático da rua (ou foto da fachada) quando houver. -->
+        <div class="slot map-slot span-6 start-7" data-slot="foto" role="img" aria-label="Espaço reservado para o mapa do endereço"><span><b>mapa</b>Rua Sete de Setembro, Liberdade</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer footer--dark ground-inverse closing g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Agende a sua avaliação</h2>
+        <p>A conversa começa pelo WhatsApp.</p>
+      </div>
+      <a class="btn btn--primary btn--xl" data-wa href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1%2C%20Dra.%20Shayenne%2C%20vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o">Agendar avaliação</a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span><span data-clinic-name>Dra. Shayenne Frulani</span></a>
+          <p class="footer__lede">Cirurgiã-dentista em Resende, com ortodontia e harmonização facial.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Tratamentos</h3><ul><li><a href="#sorriso">Sorriso</a></li><li><a href="#face">Face</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Consultório</h3><ul><li><a href="#metodo">Método</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#consulta">Primeira consulta</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contato</h3><ul><li><a href="#faq">Perguntas</a></li><li><a href="#visita">Visita</a></li><li><a data-ig href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Registro</h3><ul><li>CRO RJ 41350</li><li>Atendimento particular</li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 <span data-clinic-name>Dra. Shayenne Frulani</span>. Este site é uma prévia de proposta e ainda não foi publicado.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" data-wa href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1%2C%20Dra.%20Shayenne%2C%20vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o">Agendar avaliação</a>
+</nav>
+
+<script src="config.js"></script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
